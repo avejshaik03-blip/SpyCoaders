@@ -1,0 +1,753 @@
+.nav{
+    display: flex;
+    background-color: orangered;
+    height: 60px;
+    position: fixed;
+    top: 0%;
+     left: 0%;
+     right: 0%;
+}
+
+.nam {
+    color: white;
+    padding: 0px 50px;
+
+}
+
+
+.barr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 75%;
+    color: white;
+}
+
+.hlo {
+    margin-top:60px ;
+    height: 400px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)), url("../project/header_image.1dc0f346d407fc577d16.jpg");
+    background-position:center;
+    background-size: 100% 170%;
+    background-attachment: scroll;
+    
+}
+
+.ser {
+    font-size: 100%;
+    font-weight: 10%;
+    margin-top: 80px;
+    margin-left: 35%;
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    width: 20%;
+}
+
+.button {
+    background-color: orangered;
+    border: 2px solid white;
+    color: aliceblue;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+
+
+}
+
+.button:hover {
+    background-color: white;
+    color: orangered;
+}
+
+.hlo h1 {
+    color: white;
+    margin-left: 33%;
+}
+
+.hlo p {
+    color: white;
+    margin-left: 38%;
+}
+
+.cat {
+    margin-top: 40px;
+    margin-left: 100px;
+
+}
+
+.cat hr {
+    border: 2px solid orangered;
+    width: 100PX;
+    margin-left: 5px;
+    margin-bottom: 60px;
+}
+
+.cardss {
+    display: flex;
+    margin: 30px 80px;
+
+}
+
+.beef {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card ::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.spa {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 250px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 50px;
+    padding: 2px;
+    text-align: center;
+}
+
+.chicken {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card2 ::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card2:hover {
+    transform: translateY(-10px);
+}
+
+.spa2 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 210px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 90px;
+    padding: 3px;
+    text-align: center;
+
+}
+
+.dessert {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card3::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card3:hover {
+    transform: translateY(-10px);
+}
+
+.spa3 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.lamb {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card4::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card4:hover {
+    transform: translateY(-10px);
+}
+
+.spa4 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 0px;
+    text-align: center;
+
+}
+
+.cardss2 {
+    display: flex;
+    margin: 30px 80px;
+}
+
+.miscellaneous {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card5::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card5:hover {
+    transform: translateY(-10px);
+}
+
+.spa5 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 150px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 150px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.pasta {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card6::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card6:hover {
+    transform: translateY(-10px);
+}
+
+.spa6 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.pork {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card7::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card7:hover {
+    transform: translateY(-10px);
+}
+
+.spa7 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.seafood {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card8::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card8:hover {
+    transform: translateY(-10px);
+}
+
+.spa8 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.cardss3 {
+    display: flex;
+    margin: 30px 80px;
+}
+
+.side {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card9::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card9:hover {
+    transform: translateY(-10px);
+}
+
+.spa9 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 250px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 50px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.starter {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card10::before {
+    display: flex;
+    position: absolute;
+
+}
+
+.card10:hover {
+    transform: translateY(-10px);
+}
+
+.spa10 {
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 2px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.vegan {
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card11::before{
+    display: flex;
+    position: absolute;
+
+}
+
+.card11:hover{
+    transform: translateY(-10px);
+}
+
+.spa11{
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 222px;
+    margin-top: 2px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.vegetarian{
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card12::before{
+    display: flex;
+    position: absolute;
+
+}
+
+.card12:hover{
+    transform: translateY(-10px);
+}
+
+.spa12{
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 180px;
+    margin-top: 0px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 120px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.cardss4{
+    display: flex;
+    margin: 30px 80px;
+}
+
+.breakfast{
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+.card13::before{
+    display: flex;
+    position: absolute;
+}
+
+.card13:hover{
+    transform: translateY(-10px);
+}
+
+.spa13{
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 200px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 100px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+
+.goat{
+    background-color: white;
+    width: 250px;
+    height: 150px;
+    box-shadow: 0 5px 15px gray;
+    margin: 0px 20px;
+    border: 20px solid white;
+}
+
+
+.card14::before{
+    display: flex;
+    position: absolute;
+
+}
+
+.card14:hover{
+    transform: translateY(-10px);
+}
+
+.spa14{
+    background-color: orangered;
+    color: white;
+    height: 20px;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 17px;
+    width: 80px;
+    padding: 5px 3px;
+    text-align: center;
+
+}
+@media (min-width:875px)and (max-width:992px) {
+
+    .nav{
+        width: 100%;
+    }
+    
+    .hlo {
+        
+        width: 153%;
+  
+}
+.ser{
+    padding: 20px 100px;
+    margin-left: 370px;
+    margin-top: 100px;
+}
+
+.button {
+
+    margin-left: 20px;
+    margin-top: -110px;
+    width: 60px;
+    height: 60px;
+}
+.hlo h1 {
+    color: white;
+    margin-left: 380px;
+    display: flex;
+}
+
+.hlo p {
+    color: white;
+    margin-left: 35%;
+}
+.cat{
+margin-left: 10px;
+}
+.cardss{
+    margin-left: 10px;
+}
+.cardss2{
+    margin-left: 10px;
+}
+.cardss3{
+    margin-left: 10px;
+}
+.cardss4{
+    margin-left: 10px;
+}
+}
+
+@media (min-width:768px ) and (max-width:874px){
+
+    .nav{
+        width: 100%;
+    }
+    
+    .hlo {
+        
+        width: 175%;
+  
+}
+.ser{
+    padding: 20px 100px;
+    margin-left: 370px;
+    margin-top: 100px;
+}
+
+.button {
+
+    margin-left: 20px;
+    margin-top: -110px;
+    width: 60px;
+    height: 60px;
+}
+
+.hlo h1 {
+    color: white;
+    margin-left: 380px;
+    display: flex;
+}
+
+.hlo p {
+    color: white;
+    margin-left: 35%;
+}
+.cat{
+margin-left: 10px;
+}
+.cardss{
+    margin-left: 10px;
+}
+.cardss2{
+    margin-left: 10px;
+}
+.cardss3{
+    margin-left: 10px;
+}
+.cardss4{
+    margin-left: 10px;
+}
+
+
+}
+
+@media (min-width:600px) and (max-width:765px){
+
+    .nav{
+        width: 100%;
+    }
+    
+    .hlo {
+        
+        width: 225%;
+  
+}
+.ser{
+    padding: 20px 100px;
+    margin-left: 370px;
+    margin-top: 100px;
+}
+
+.button {
+
+    margin-left: 20px;
+    margin-top: -110px;
+    width: 60px;
+    height: 60px;
+}
+
+.hlo h1 {
+    color: white;
+    margin-left: 380px;
+    display: flex;
+}
+
+.hlo p {
+    color: white;
+    margin-left: 35%;
+}
+.cat{
+margin-left: 10px;
+}
+.cardss{
+    margin-left: 10px;
+}
+.cardss2{
+    margin-left: 10px;
+}
+.cardss3{
+    margin-left: 10px;
+}
+.cardss4{
+    margin-left: 10px;
+}
+
+
+}
+
+
