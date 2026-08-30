@@ -87,9 +87,7 @@
 .cardss {
     display: flex;
     margin: 30px 80px;
-
 }
-
 .beef {
     background-color: white;
     width: 250px;
@@ -98,19 +96,14 @@
     margin: 0px 20px;
     border: 20px solid white;
 }
-
-
-.card ::before {
-    display: flex;
-    position: absolute;
-
+.card{
+    position: relative;
 }
 
 .card:hover {
-    transform: translateY(-10px);
+    transform: translateX(-10px);
 }
-
-.spa {
+.sap {
     background-color: orangered;
     color: white;
     height: 20px;
@@ -133,12 +126,10 @@
     border: 20px solid white;
 }
 
-
-.card2 ::before {
-    display: flex;
-    position: absolute;
-
+.card2{
+    position: relative;
 }
+
 
 .card2:hover {
     transform: translateY(-10px);
@@ -169,10 +160,8 @@
 }
 
 
-.card3::before {
-    display: flex;
-    position: absolute;
-
+.card3{
+    position: relative;
 }
 
 .card3:hover {
@@ -204,10 +193,8 @@
 }
 
 
-.card4::before {
-    display: flex;
-    position: absolute;
-
+.card4{
+    position: relative;
 }
 
 .card4:hover {
@@ -244,10 +231,8 @@
 }
 
 
-.card5::before {
-    display: flex;
-    position: absolute;
-
+.card5{
+    position: relative;
 }
 
 .card5:hover {
@@ -279,10 +264,8 @@
 }
 
 
-.card6::before {
-    display: flex;
-    position: absolute;
-
+.card6{
+    position: relative;
 }
 
 .card6:hover {
@@ -311,13 +294,12 @@
     box-shadow: 0 5px 15px gray;
     margin: 0px 20px;
     border: 20px solid white;
+    
 }
 
 
-.card7::before {
-    display: flex;
-    position: absolute;
-
+.card7{
+    position: relative;
 }
 
 .card7:hover {
@@ -349,10 +331,8 @@
 }
 
 
-.card8::before {
-    display: flex;
-    position: absolute;
-
+.card8{
+    position: relative;
 }
 
 .card8:hover {
@@ -389,10 +369,8 @@
 }
 
 
-.card9::before {
-    display: flex;
-    position: absolute;
-
+.card9{
+    position: relative;
 }
 
 .card9:hover {
@@ -424,10 +402,8 @@
 }
 
 
-.card10::before {
-    display: flex;
-    position: absolute;
-
+.card10{
+    position: relative;
 }
 
 .card10:hover {
@@ -459,10 +435,8 @@
 }
 
 
-.card11::before{
-    display: flex;
-    position: absolute;
-
+.card11{
+    position: relative;
 }
 
 .card11:hover{
@@ -494,10 +468,8 @@
 }
 
 
-.card12::before{
-    display: flex;
-    position: absolute;
-
+.card12{
+    position: relative;
 }
 
 .card12:hover{
@@ -533,9 +505,8 @@
     border: 20px solid white;
 }
 
-.card13::before{
-    display: flex;
-    position: absolute;
+.card13{
+    position: relative;
 }
 
 .card13:hover{
@@ -567,10 +538,8 @@
 }
 
 
-.card14::before{
-    display: flex;
-    position: absolute;
-
+.card14{
+    position: relative;
 }
 
 .card14:hover{
